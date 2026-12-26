@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="#hero" class="logo">&lt;Alex<span>Dev</span>/&gt;</a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark/light theme">
+          🌙
+        </button>
+        <button id="hamburger" class="hamburger" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero container">
+      <p class="hero-tag">Available for Internships & Full-Time Roles</p>
+      <h1>Hi, I'm <span class="accent">Alex Rivera</span>.<br />I build clean, responsive web apps.</h1>
+      <p class="hero-sub">
+        Frontend-focused developer passionate about semantic HTML, modern CSS, and interactive JavaScript experiences.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </section>
+
+    <!-- About Me & Resume Credentials -->
+    <section id="about" class="section container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="card">
+          <h3>Background</h3>
+          <p>
+            I'm a software developer focused on building accessible, mobile-first websites and web applications. I enjoy turning complex problems into intuitive, fast, and visually balanced interfaces.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Resume Credentials</h3>
+          <ul class="credentials-list">
+            <li><strong>Education:</strong> B.Tech in Computer Science (2022–2026)</li>
+            <li><strong>Experience:</strong> Web Development Intern — Built responsive landing pages & UI components</li>
+            <li><strong>Certifications:</strong> Responsive Web Design, JavaScript Algorithms & Data Structures</li>
+          </ul>
+          <a href="#" class="btn btn-outline btn-sm" onclick="alert('Replace this link with your PDF resume URL!'); return false;">Download Resume</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Grid -->
+    <section id="skills" class="section container">
+      <h2 class="section-title">Tech Stack & Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">HTML5 & Semantic Markup</div>
+        <div class="skill-card">CSS3 / Flexbox / Grid</div>
+        <div class="skill-card">TailwindCSS</div>
+        <div class="skill-card">JavaScript (ES6+)</div>
+        <div class="skill-card">Responsive Design</div>
+        <div class="skill-card">Git & GitHub</div>
+        <div class="skill-card">REST APIs</div>
+        <div class="skill-card">Vercel / GitHub Pages</div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="section container">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>TaskFlow Kanban App</h3>
+          <p>A drag-and-drop productivity board with localStorage persistence and dark mode support.</p>
+          <div class="tags">
+            <span>HTML5</span><span>CSS Grid</span><span>JavaScript</span>
+          </div>
+          <button class="btn btn-primary btn-sm open-modal"
+            data-title="TaskFlow Kanban App"
+            data-desc="Built a lightweight task management board featuring create/edit/delete workflows, column status updates, and automatic browser storage persistence."
+            data-tech="HTML5, CSS3 Grid, Vanilla JavaScript (ES6+), LocalStorage"
+            data-demo="https://github.com/your-username"
+            data-code="https://github.com/your-username">
+            View Details
+          </button>
+        </article>
+
+        <article class="project-card">
+          <h3>WeatherNow Dashboard</h3>
+          <p>Real-time weather forecast app with city search, 5-day outlook, and responsive cards.</p>
+          <div class="tags">
+            <span>API</span><span>Flexbox</span><span>JS ES6+</span>
+          </div>
+          <button class="btn btn-primary btn-sm open-modal"
+            data-title="WeatherNow Dashboard"
+            data-desc="Integrates a public weather REST API to fetch live conditions, humidity, wind speed, and multi-day forecasts with error handling for invalid city queries."
+            data-tech="HTML5, Flexbox, Async/Await Fetch API"
+            data-demo="https://github.com/your-username"
+            data-code="https://github.com/your-username">
+            View Details
+          </button>
+        </article>
+
+        <article class="project-card">
+          <h3>DevPortfolio Showcase</h3>
+          <p>This responsive portfolio site with theme toggling, mobile navigation, and modal popups.</p>
+          <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>GitHub Pages</span>
+          </div>
+          <button class="btn btn-primary btn-sm open-modal"
+            data-title="DevPortfolio Showcase"
+            data-desc="Designed mobile-first using semantic HTML5, CSS custom properties for dark/light themes, smooth scrolling, and accessible modal dialogs."
+            data-tech="HTML5, CSS3 (Flexbox/Grid), JavaScript, GitHub Pages"
+            data-demo="https://github.com/your-username"
+            data-code="https://github.com/your-username">
+            View Details
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="card contact-card">
+        <p>Interested in collaborating or have an opportunity? Feel free to reach out!</p>
+        <div class="contact-links">
+          <a href="mailto:alex.rivera@example.com" class="btn btn-primary">Email Me</a>
+          <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+          <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Alex Rivera. Built with HTML5, CSS3 & JavaScript.</p>
+  </footer>
+
+  <!-- Project Modal Popup -->
+  <div id="project-modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="close-modal" class="close-btn" aria-label="Close modal">&times;</button>
+      <h3 id="modal-title">Project Title</h3>
+      <p id="modal-desc"></p>
+      <p class="modal-tech"><strong>Tech Stack:</strong> <span id="modal-tech"></span></p>
+      <div class="modal-actions">
+        <a id="modal-demo" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Demo</a>
+        <a id="modal-code" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Source Code</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
